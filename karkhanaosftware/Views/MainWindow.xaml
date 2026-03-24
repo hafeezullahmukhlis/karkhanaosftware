@@ -1,0 +1,123 @@
+﻿<Window x:Class="karkhanaosftware.Views.MainWindow"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+        xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+        xmlns:iconPacks="http://metro.mahapps.com/winfx/xaml/iconpacks"
+        xmlns:local="clr-namespace:karkhanaosftware"
+        mc:Ignorable="d"
+        WindowStyle="None"
+        AllowsTransparency="True"
+        DataContext="mainWindow"
+        Background="Transparent"
+        WindowStartupLocation="CenterScreen"
+        Title="Dashboard" Height="720" Width="1080" >
+    <Border CornerRadius="30" Background="#eff2f7" MouseDown="Border_MouseDown" MouseLeftButtonDown="Border_LeftMouseDown">
+        <Grid>
+          
+            <Grid.ColumnDefinitions>
+                <ColumnDefinition Width="200"/>
+                <ColumnDefinition Width="*"/>
+            </Grid.ColumnDefinitions>
+            <!--Left Menu-->
+            <Grid>
+                <Grid.RowDefinitions>
+                    <RowDefinition Height="auto"/>
+                    <RowDefinition Height="*"/>
+                </Grid.RowDefinitions>
+       <!--Menu icon-->
+                <Button Margin="30 30 0 0"  Style="{StaticResource TopButton}" >
+                    <iconPacks:BootstrapIcons Kind="List" Width="15" Height="15"></iconPacks:BootstrapIcons>
+                </Button>
+
+                <Border Grid.Row="1" Background="#708191" CornerRadius="0 30 30 0">
+                    <DockPanel>
+                        <Border DockPanel.Dock="Top" HorizontalAlignment="Center"  Width="100" Height="100" CornerRadius="100"
+                        Margin="0 0 0 0">
+                            <Ellipse >
+                                <Ellipse.Fill>
+                                    <ImageBrush ImageSource="/Images/businesslogo.png"></ImageBrush>
+                                </Ellipse.Fill>
+                            </Ellipse>
+                        </Border>
+                        <TextBlock DockPanel.Dock="Top" TextAlignment="Center" Text="SBZL Software" Foreground="White" FontWeight="Bold" FontSize="16" HorizontalAlignment="Center" Margin="0 10 0 20"></TextBlock>
+                        <!--Menu separator-->
+                        <Separator DockPanel.Dock="Top" Margin="25" Background="White" Height="0.8"></Separator>
+                        <StackPanel DockPanel.Dock="Top">
+                            <Button Command="{Binding ShowWindowCommand}" CommandParameter="ProductManagement"  Style="{StaticResource MenuButtons}">
+                                <StackPanel Orientation="Horizontal">
+                                    <iconPacks:PackIconBootstrapIcons Kind="House" Style="{StaticResource menuButtonIcon}"></iconPacks:PackIconBootstrapIcons>
+                                    <TextBlock Text="Dashboard" Foreground="White" FontSize="14" VerticalAlignment="Center"></TextBlock>
+                                </StackPanel>
+                            </Button>
+
+                            <Button Style="{StaticResource MenuButtons}">
+                                <StackPanel Orientation="Horizontal">
+                                    <iconPacks:PackIconBootstrapIcons Kind="House" Style="{StaticResource menuButtonIcon}"></iconPacks:PackIconBootstrapIcons>
+                                    <TextBlock Text="InVoice" Foreground="White" FontSize="14" VerticalAlignment="Center"></TextBlock>
+                                </StackPanel>
+                            </Button>
+
+                            <Button Style="{StaticResource MenuButtons}">
+                                <StackPanel Orientation="Horizontal">
+                                    <iconPacks:PackIconBootstrapIcons Kind="House" Style="{StaticResource menuButtonIcon}"></iconPacks:PackIconBootstrapIcons>
+                                    <TextBlock Text="Invoice View" Foreground="White" FontSize="14" VerticalAlignment="Center"></TextBlock>
+                                </StackPanel>
+                            </Button>
+
+                            <Button Command="{Binding ShowPurchaseWindowCommand}" Style="{StaticResource MenuButtons}">
+                                <StackPanel Orientation="Horizontal">
+                                    <iconPacks:PackIconBootstrapIcons Kind="House" Style="{StaticResource menuButtonIcon}"></iconPacks:PackIconBootstrapIcons>
+                                    <TextBlock Text="Stock Purchase" Foreground="White" FontSize="14" VerticalAlignment="Center"></TextBlock>
+                                </StackPanel>
+                            </Button>
+
+                            <Button Style="{StaticResource MenuButtons}">
+                                <StackPanel Orientation="Horizontal">
+                                    <iconPacks:PackIconBootstrapIcons Kind="House" Style="{StaticResource menuButtonIcon}"></iconPacks:PackIconBootstrapIcons>
+                                    <TextBlock Text="Purchase View" Foreground="White" FontSize="14" VerticalAlignment="Center"></TextBlock>
+                                </StackPanel>
+                            </Button>
+
+                            <Button Command="{Binding ShowCustomerWindowCommand}" Style="{StaticResource MenuButtons}">
+                                <StackPanel Orientation="Horizontal">
+                                    <iconPacks:PackIconBootstrapIcons Kind="House" Style="{StaticResource menuButtonIcon}"></iconPacks:PackIconBootstrapIcons>
+                                    <TextBlock Text="Customer Acount" Foreground="White" FontSize="14" VerticalAlignment="Center"></TextBlock>
+                                </StackPanel>
+                            </Button>
+
+                            <Button Command="{Binding ShowSupplierWindowCommand}" Style="{StaticResource MenuButtons}">
+                                <StackPanel Orientation="Horizontal">
+                                    <iconPacks:PackIconBootstrapIcons Kind="House" Style="{StaticResource menuButtonIcon}"></iconPacks:PackIconBootstrapIcons>
+                                    <TextBlock Text="Supplier Account" Foreground="White" FontSize="14" VerticalAlignment="Center"></TextBlock>
+                                </StackPanel>
+                            </Button>
+
+                            <Button Style="{StaticResource MenuButtons}">
+                                <StackPanel Orientation="Horizontal">
+                                    <iconPacks:PackIconBootstrapIcons Kind="House" Style="{StaticResource menuButtonIcon}"></iconPacks:PackIconBootstrapIcons>
+                                    <TextBlock Text="Staff" Foreground="White" FontSize="14" VerticalAlignment="Center"></TextBlock>
+                                </StackPanel>
+                            </Button>
+                            <Button Style="{StaticResource MenuButtons}">
+                                <StackPanel Orientation="Horizontal">
+                                    <iconPacks:PackIconBootstrapIcons Kind="House" Style="{StaticResource menuButtonIcon}"></iconPacks:PackIconBootstrapIcons>
+                                    <TextBlock Text="Expenses" Foreground="White" FontSize="14" VerticalAlignment="Center"></TextBlock>
+                                </StackPanel>
+                            </Button>
+                            <Button Style="{StaticResource MenuButtons}">
+                                <StackPanel Orientation="Horizontal">
+                                    <iconPacks:PackIconBootstrapIcons Kind="House" Style="{StaticResource menuButtonIcon}"></iconPacks:PackIconBootstrapIcons>
+                                    <TextBlock Text="Reports" Foreground="White" FontSize="14" VerticalAlignment="Center"></TextBlock>
+                                </StackPanel>
+                            </Button>
+                        </StackPanel>
+                    </DockPanel>
+                </Border>
+
+            </Grid>
+            
+          
+        </Grid>
+    </Border>
+</Window>
